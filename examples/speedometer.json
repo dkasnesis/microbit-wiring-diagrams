@@ -1,0 +1,11 @@
+{
+  "title": "Speedometer: 2 IR sensors, traffic light, LCD",
+  "lang": "en",
+  "voltage": {"V1": "3V3", "V2": "5V"},
+  "modules": [
+    {"type": "obstacle", "name": "IR sensor 1 (start)", "signal": "P1"},
+    {"type": "obstacle", "name": "IR sensor 2 (finish)", "signal": "P2"},
+    {"type": "traffic_light", "name": "Traffic light", "pins": [["GND", "GND"], ["R", "P15"], ["Y", "P14"], ["G", "P13"]]},
+    {"type": "lcd", "name": "LCD 16x2 (I2C)", "pins": [["GND", "G@I2C"], ["VCC", "V2@I2C"], ["SDA", "20@I2C"], ["SCL", "19@I2C"]]}
+  ]
+}

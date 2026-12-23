@@ -1,0 +1,30 @@
+{
+  "lang": "el",
+  "title": "Φανάρι με ποτενσιόμετρο",
+  "voltage": {"V1": "3V3", "V2": "5V"},
+  "wires": [
+    {"from": "P0", "to": "J4", "color": "yellow"},
+    {"from": "P1", "to": "J10", "color": "orange"},
+    {"from": "P2", "to": "J14", "color": "blue"},
+    {"from": "P8", "to": "J18", "color": "green"},
+    {"from": "GND", "to": "T-8"},
+    {"from": "V", "to": "T+12"},
+    {"from": "T+2", "to": "J2"},
+    {"from": "T-6", "to": "J6"},
+    {"from": "T-11", "to": "E11"},
+    {"from": "T-15", "to": "E15"},
+    {"from": "T-20", "to": "E19"}
+  ],
+  "parts": [
+    {"type": "potentiometer", "pins": ["G2", "G4", "G6"], "label": "10 kΩ"},
+    {"type": "resistor", "pins": ["G10", "D10"], "value": "220", "label": ""},
+    {"type": "resistor", "pins": ["G14", "D14"], "value": "220", "label": ""},
+    {"type": "resistor", "pins": ["G18", "D18"], "value": "220", "label": "3 × 220 Ω", "label_at": "C23"},
+    {"type": "led", "pins": {"+": "A10", "-": "A11"}, "color": "red"},
+    {"type": "led", "pins": {"+": "A14", "-": "A15"}, "color": "yellow"},
+    {"type": "led", "pins": {"+": "A18", "-": "A19"}, "color": "green"}
+  ],
+  "modules": [
+    {"type": "servo", "name": "Servo", "signal": "P13"}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "wires": [
+    {"from": "P0", "to": "J3", "color": "orange"},
+    {"from": "P1", "to": "J5", "color": "green"},
+    {"from": "P2", "to": "J6", "color": "blue"},
+    {"from": "GND", "to": "T-8"},
+    {"from": "V", "to": "T+9"},
+    {"from": "P16", "to": "J26", "color": "yellow"},
+    {"from": "T-4", "to": "E4"},
+    {"from": "T+24", "to": "J24"},
+    {"from": "T-30", "to": "J30"}
+  ],
+  "parts": [
+    {"type": "resistor", "pins": ["G3", "D3"], "value": "100", "label": ""},
+    {"type": "resistor", "pins": ["G5", "D5"], "value": "100", "label": ""},
+    {"type": "resistor", "pins": ["G6", "D6"], "value": "100", "label": "3 × 100 Ω"},
+    {"type": "resistor", "pins": ["H26", "H30"], "value": "10k"},
+    {"type": "rgb_led", "pins": {"R": "A3", "-": "B4", "G": "A5", "B": "A6"}},
+    {"type": "button", "pins": ["F24", "F26", "E24", "E26"]}
+  ]
+}
